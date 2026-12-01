@@ -1558,6 +1558,36 @@ input:focus,select:focus,.secname:focus{border-color:#F0603C!important;backgroun
 #dash .act .row{display:flex;width:100%;align-items:center}
 #backHome{position:fixed;top:14px;left:14px;z-index:60;border:0;border-radius:12px;padding:9px 14px;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit;background:#fff;color:#c94a2a;border:1px solid #f0d0c6;box-shadow:0 8px 20px rgba(30,40,60,.1)}
 @media(max-width:820px){#dash .cards{grid-template-columns:1fr}#dash .mid{grid-template-columns:1fr}#dash .strip{grid-template-columns:1fr 1fr}}
+/* ===== Perbaikan tampilan HP (1 Des 2026) - tidak berlaku di split view >= 1200px ===== */
+#dash .act .row{gap:12px}
+#dash .act .cir{flex-shrink:0}
+@media (max-width:1199px){
+  /* tombol Beranda ikut gulir (bukan melayang) dan header diberi ruang di atas judul */
+  #backHome{position:absolute}
+  .top{padding-top:58px}
+}
+@media (max-width:600px){
+  /* satuan terbaca penuh: 2 kolom x 2 baris */
+  .item .r{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  /* bar total: tidak pernah melebihi lebar layar */
+  .sumbar .inner{padding-left:12px;padding-right:12px}
+  .sumbar .top2{flex-wrap:wrap;gap:8px}
+  .sumbar .top2>div:first-child{min-width:0;max-width:100%}
+  .sumbar .totv{font-size:20px;white-space:nowrap}
+  .sumbar .btns{width:100%;min-width:0}
+  .sumbar .btns .btn{white-space:nowrap}
+  .sumbar #sb-pdf{flex:1 1 auto;min-width:0;padding-left:10px;padding-right:10px}
+  .wrap{padding-bottom:170px}
+  /* panel Panduan nego: kolom boleh menyempit, kotak ke-3 satu baris penuh (penyebab utama halaman melebar 415px) */
+  .nego .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .nego .b{min-width:0}
+  .nego .b:last-child{grid-column:1/-1}
+  .nego .b .v{font-size:13px;overflow-wrap:anywhere}
+  /* email tidak terpotong */
+  .grid2:has(#i-email){grid-template-columns:1fr}
+}
 </style>
 <script>
 (function(){
