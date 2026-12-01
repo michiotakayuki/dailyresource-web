@@ -830,5 +830,28 @@ if("IntersectionObserver" in window){
 (function(){var v=document.getElementById("vid");if(!v)return;var tabs=[].slice.call(document.querySelectorAll(".vtabs button"));
 function pick(b){tabs.forEach(function(x){x.setAttribute("aria-selected",x===b)});v.pause();v.poster=b.getAttribute("data-poster");v.src=b.getAttribute("data-src");v.load()}
 tabs.forEach(function(b,i){b.addEventListener("click",function(){pick(b)});b.addEventListener("keydown",function(e){var n=e.key==="ArrowRight"?(i+1)%tabs.length:e.key==="ArrowLeft"?(i+tabs.length-1)%tabs.length:-1;if(n>=0){e.preventDefault();tabs[n].focus();pick(tabs[n])}})})})();</script>
+<script>
+/* Teruskan parameter iklan (fbclid, ttclid, gclid, utm_*) ke link checkout lynk.id. Hanya sessionStorage; URL halaman tidak diubah. */
+(function(){
+  var KEYS=['fbclid','ttclid','gclid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  var SS='dr_ad_params';
+  function ambil(){
+    var out={},ada=false;
+    try{var q=new URLSearchParams(location.search);KEYS.forEach(function(k){var v=q.get(k);if(v){out[k]=v;ada=true}})}catch(e){}
+    if(ada){try{sessionStorage.setItem(SS,JSON.stringify(out))}catch(e){}return out}
+    try{return JSON.parse(sessionStorage.getItem(SS)||'{}')||{}}catch(e){return {}}
+  }
+  var P=ambil(),ks=Object.keys(P).filter(function(k){return KEYS.indexOf(k)>-1});
+  if(!ks.length)return;
+  Array.prototype.forEach.call(document.querySelectorAll('a[href*="lynk.id/"]'),function(a){
+    try{
+      var u=new URL(a.href);
+      if(!/(^|\.)lynk\.id$/.test(u.hostname))return;
+      ks.forEach(function(k){if(!u.searchParams.has(k))u.searchParams.set(k,P[k])});
+      a.href=u.toString();
+    }catch(e){}
+  });
+})();
+</script>
 </body>
 </html>
