@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quot-in: Bikin Quotation &amp; Invoice Tanpa Excel atau Canva</title>
-<meta name="description" content="Web app quotation dan invoice untuk videografer, fotografer, dan usaha jasa. Preview langsung, 9 tema, data di perangkatmu. Beli sekali.">
+<title>Quot-in: Quotation dan Invoice Rapi, Hitungan Otomatis</title>
+<meta name="description" content="Bikin quotation dan invoice jadi PDF rapi dari satu form. Pajak dan total otomatis, rincian bisa ditutup, 9 tema. Sekali bayar, tanpa langganan.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Quot-in: quotation dan invoice rapi tanpa Excel atau Canva">
-<meta property="og:description" content="Isi data, lihat dokumen jadi langsung, simpan sebagai PDF. 9 tema, rincian bisa dibuka atau ditutup per bagian. Beli sekali.">
+<meta property="og:title" content="Quot-in: quotation dan invoice rapi, hitungan otomatis">
+<meta property="og:description" content="Isi form, dokumen jadi di sebelahnya, simpan sebagai PDF. Pajak otomatis, rincian bisa ditutup, 9 tema. Sekali bayar.">
 <meta name="theme-color" content="#111310">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20512%20512%22%20%3E%3Crect%20%20rx=%22112%22%20fill=%22%23111310%22/%3E%3Cpath%20d=%22M194.6%20324.8A98%2098%200%201%201%20324.8%20194.6%22%20fill=%22none%22%20stroke=%22%23F4F3EE%22%20stroke-width=%2284%22%20stroke-linecap=%22round%22/%3E%3Cpath%20d=%22M260%20260L380%20380%22%20fill=%22none%22%20stroke=%22%23C4F74A%22%20stroke-width=%2272%22%20stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <script>document.documentElement.className+=' js';</script>
@@ -367,7 +367,30 @@ fbq('track','ViewContent',{content_name:'Quot-in',content_type:'product',value:8
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="lynk.id/maretaputri"]');if(a){fbq('track','InitiateCheckout',{content_name:'Quot-in',value:89000,currency:'IDR'});}},true);
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1437402825143995&ev=PageView&noscript=1"/></noscript>
-<!-- End Meta Pixel Code --></head>
+<!-- End Meta Pixel Code --><style>
+/* MINI DEMO */
+.md-grid{display:grid;gap:22px}
+.md-form label{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mu2);margin:0 0 6px}
+.md-form input{width:100%;min-height:48px;margin-bottom:14px;padding:0 14px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit;font-size:16px}
+.md-form input:focus-visible,.md-seg button:focus-visible,.md-tog:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.md-seg{display:flex;gap:8px;margin-bottom:18px}
+.md-seg button{flex:1;min-height:44px;border-radius:12px;background:var(--s1);color:var(--mu);border:1px solid var(--ln);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.md-seg button[aria-pressed=true]{background:var(--tx);color:#111310;border-color:var(--tx)}
+.md-h,.md-r{display:grid;grid-template-columns:minmax(0,1fr) 56px 112px;gap:8px}
+.md-h{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mu2);margin-bottom:6px}
+.md-h span:nth-child(n+2){text-align:right}
+.md-r input{margin-bottom:8px;padding:0 10px}
+.md-r .mdA,.md-r .mdP{text-align:right}
+.md-tog{margin-top:6px;min-height:44px;padding:0 18px;border-radius:12px;background:transparent;color:var(--lime);border:1px solid var(--lime);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.md-tog[aria-pressed=true]{background:var(--lime);color:#111310}
+.md-note{margin-top:12px;font-size:13px;color:var(--mu2);max-width:46ch}
+.md-doc{min-width:0}
+.studio .cap{margin-top:18px}
+#masalah .prob{align-self:start}
+#hero+.sec{padding-bottom:0}
+@media(min-width:900px){.md-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:start}}
+</style>
+</head>
 <body>
 <header class="top"><div class="c">
  <a class="logo" href="#hero" aria-label="Quot-in, ke atas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true"><rect width="28" height="28" aria-hidden="true" rx="112" fill="#111310"/><path d="M224.6 340.5A100 100 0 1 1 340.5 224.6" fill="none" stroke="#F4F3EE" stroke-width="56" stroke-linecap="round"/><path d="M268 268L378 378" fill="none" stroke="#111310" stroke-width="80" stroke-linecap="round"/><path d="M268 268L378 378" fill="none" stroke="#C4F74A" stroke-width="56" stroke-linecap="round"/></svg>Quot-in</a>
@@ -377,11 +400,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <main>
 <section id="hero"><div class="c hgrid">
  <div>
-  <span class="lbl">QUOTATION + INVOICE UNTUK PEKERJA KREATIF</span>
-  <h1>Quotation rapi, tanpa buka Excel atau Canva lagi.</h1>
-  <p class="hsub">Isi datanya, lihat dokumennya jadi langsung di sebelahnya. Cocok untuk videografer, fotografer, dan usaha jasa.</p>
-  <div class="hcta"><a class="btn" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli Quot-in <span data-price>Rp89.000</span></a><a class="link" href="#contoh">Lihat contoh hasil</a></div>
-  <p class="micro">Beli sekali. Data di perangkatmu. Tanpa akun.</p>
+  <span class="lbl">QUOTATION DAN INVOICE UNTUK USAHA KECIL</span>
+  <h1>Bikin quotation dan invoice udah nggak repot lagi.</h1>
+  <p class="hsub">Isi nama klien dan item, PDF-nya jadi di sebelahnya. Pajak dan total dihitung otomatis. Klien suka menawar per item? Rinciannya bisa kamu tutup.</p>
+  <div class="hcta"><a class="btn" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli Quot-in <span data-price>Rp89.000</span></a><a class="link" href="#demo">Coba demo-nya</a></div>
+  <p class="micro">Sekali bayar, tanpa langganan. Data tersimpan di perangkatmu.</p>
  </div>
  <div class="mock" id="mock">
   <div class="glow"></div>
@@ -400,20 +423,42 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </div></section>
 
 <section class="sec" style="padding-top:0"><div class="c">
- <ul class="chips"><li><i class="dot"></i>Offline setelah dibuka pertama</li><li><i class="dot"></i>Data di perangkatmu</li><li><i class="dot"></i>Bisa dipasang seperti aplikasi (PWA)</li><li><i class="dot"></i>Beli sekali</li></ul>
+ <ul class="chips"><li><i class="dot"></i>Sekali bayar</li><li><i class="dot"></i>Tanpa akun</li><li><i class="dot"></i>Data di perangkatmu</li><li><i class="dot"></i>Bisa offline setelah dibuka pertama</li></ul>
+</div></section>
+
+<section class="sec" id="demo"><div class="c">
+ <div class="tc" aria-hidden="true"><span>01 / 10</span><i></i><span>DEMO</span></div>
+ <span class="lbl">COBA SEKARANG</span>
+ <h2>Ketik tiga item, lihat dokumenmu jadi.</h2>
+ <p class="lead">Ganti nama usaha, klien, atau harga. Dokumennya berubah saat itu juga. Coba tombol Tutup rincian, atau pindah ke Invoice.</p>
+ <div class="studio"><div class="sbar"><span>DEMO</span><span><i class="dot"></i>LIVE</span></div><div class="sbody">
+  <div class="md-grid">
+   <form class="md-form" onsubmit="return false" autocomplete="off">
+    <div class="md-seg" role="group" aria-label="Jenis dokumen"><button type="button" id="mdQ" aria-pressed="true">Quotation</button><button type="button" id="mdI" aria-pressed="false">Invoice</button></div>
+    <label for="mdB">Nama usahamu</label><input id="mdB" maxlength="28" value="Studio Contoh">
+    <label for="mdC">Nama klien</label><input id="mdC" maxlength="28" value="Toko Maju Jaya">
+    <div class="md-h"><span>Item</span><span>Qty</span><span>Harga</span></div>
+    <div class="md-r"><input class="mdN" aria-label="Nama item 1" maxlength="26" value="Desain logo"><input class="mdA" aria-label="Qty item 1" inputmode="numeric" maxlength="3" value="1"><input class="mdP" aria-label="Harga item 1" inputmode="numeric" maxlength="9" value="2500000"></div>
+    <div class="md-r"><input class="mdN" aria-label="Nama item 2" maxlength="26" value="Revisi dan file akhir"><input class="mdA" aria-label="Qty item 2" inputmode="numeric" maxlength="3" value="1"><input class="mdP" aria-label="Harga item 2" inputmode="numeric" maxlength="9" value="1000000"></div>
+    <div class="md-r"><input class="mdN" aria-label="Nama item 3" maxlength="26" value="Cetak banner"><input class="mdA" aria-label="Qty item 3" inputmode="numeric" maxlength="3" value="2"><input class="mdP" aria-label="Harga item 3" inputmode="numeric" maxlength="9" value="750000"></div>
+    <button type="button" class="md-tog" id="mdT" aria-pressed="false">Tutup rincian</button>
+    <p class="md-note" id="mdCap">Rincian terbuka: klien melihat harga tiap item.</p>
+   </form>
+   <div class="md-doc"><div class="dwrap" style="border-radius:16px"><article class="doc th-pastel" id="mdDoc" data-doc="mini" data-tax="1"><header class="dh"><div><div class="co" id="mdCo">Studio Contoh</div><div class="cos">Jl. Contoh No. 0, Kota Contoh<br>(alamat contoh)</div></div><div class="dt"><div class="dtitle" id="mdTitle">Quotation</div><div class="meta" id="mdMeta">Contoh &middot; QT-001</div></div></header><div class="to"><span class="lbl">Kepada</span><b class="client" id="mdCl">Toko Maju Jaya</b></div><table class="items"><thead><tr><th class="c-n">Deskripsi</th><th class="c-q r">Qty</th><th class="c-p r">Harga</th><th class="c-a r">Jumlah</th></tr></thead><tbody id="mdRows"></tbody></table><div class="totwrap"><div class="sum" id="mdSum"></div></div><p id="mdBank" style="margin-top:1.2em;font-size:.78em;color:var(--d-meta)" hidden>Pembayaran ke Bank Contoh 0000 0000 00 (rekening contoh)</p></article></div></div>
+  </div>
+  <p class="cap">Ini demo singkat. Aplikasinya punya lebih banyak isian dan tema. Semua jalan di browsermu dan tidak mengirim apa pun ke mana-mana.</p>
+ </div></div>
+ <div class="cta"><a class="btn" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli Quot-in <span data-price>Rp89.000</span></a></div>
 </div></section>
 
 <section class="sec" id="masalah"><div class="c">
- <div class="tc" aria-hidden="true"><span>01 / 11</span><i></i><span>MASALAH</span></div>
- <span class="lbl">KAMU PASTI PERNAH ADA DI SINI</span>
- <h2>Klien baru, buat dari nol lagi. Hitung ulang lagi.</h2>
+ <div class="tc" aria-hidden="true"><span>02 / 10</span><i></i><span>MASALAH</span></div>
+ <span class="lbl">SERING TERJADI</span>
+ <h2>Tiap ada klien baru, buka file lama, ganti angka, hitung ulang.</h2>
  <div class="two">
   <div class="prob">
-    <p>Tiap ada klien baru, kamu buka file lama. Hapus nama klien, ganti angka, geser kolom, lalu cek satu-satu. Lagi dan lagi.</p>
-    <p>Satu rumus bergeser, totalnya salah, dan kamu baru sadar setelah dikirim.</p>
-    <p>Tidak semua orang jago Excel. Tidak semua orang langganan Canva. Dan kamu tidak perlu jadi dua-duanya. Kamu jadi videografer atau fotografer untuk berkarya, tapi waktunya habis jadi admin tabel.</p>
-    <p>Setelah itu klien membuka dokumennya, melihat harga satuan, lalu menawar satu per satu.</p>
-    <p class="hit">Quot-in dibuat untuk memutus siklus itu. Isi sekali, dokumennya jadi.</p>
+    <p>Satu rumus bergeser dan totalnya salah, baru ketahuan setelah terkirim. Lalu klien melihat harga satuan dan menawar satu per satu.</p>
+    <p class="hit">Quot-in membuat quotation dan invoice dari satu form. Isi sekali, dokumen jadi.</p>
    </div>
    <div>
     <div class="ba" id="ba" data-s="0">
@@ -424,73 +469,29 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
     <input class="ba-in" id="baIn" type="range" min="0" max="1" step="1" value="0" aria-label="Geser antara Sebelum dan Sesudah">
    </div>
-   <p class="cap">Ilustrasi alur kerja. Bukan tampilan asli aplikasi lain.</p>
+   <p class="cap">Ilustrasi alur kerja.</p>
   </div>
  </div>
 </div></section>
 
 <section class="sec lite" id="cara"><div class="c">
- <div class="tc" aria-hidden="true"><span>02 / 11</span><i></i><span>CARA KERJA</span></div>
+ <div class="tc" aria-hidden="true"><span>03 / 10</span><i></i><span>CARA KERJA</span></div>
  <span class="lbl">CARA KERJANYA</span>
  <h2>Isi, lihat langsung, kirim.</h2>
  <div class="steps">
-  <div class="step panel"><span class="n">01 / ISI</span><h3>Isi data sekali</h3><p>Logo, identitas, rekening, dan tanda tangan tersimpan dan dipakai ulang di setiap dokumen.</p></div>
-  <div class="step panel"><span class="n">02 / LIHAT LANGSUNG</span><h3>Dokumen jadi saat kamu mengetik</h3><p>Di layar desktop, form di kiri dan dokumen di kanan berubah bersamaan.</p></div>
-  <div class="step panel"><span class="n">03 / KIRIM</span><h3>Simpan sebagai PDF</h3><p>Pilih Download PDF, lalu simpan sebagai PDF lewat dialog cetak browser.</p></div>
+  <div class="step panel"><span class="n">01 / ISI</span><h3>Isi data usahamu sekali</h3><p>Logo, rekening, dan tanda tangan tersimpan, lalu dipakai di setiap quotation dan invoice.</p></div>
+  <div class="step panel"><span class="n">02 / LIHAT LANGSUNG</span><h3>Isi item dan harga</h3><p>Dokumen berubah saat kamu mengetik. Pajak dan total dihitung otomatis.</p></div>
+  <div class="step panel"><span class="n">03 / KIRIM</span><h3>Simpan sebagai PDF</h3><p>Pilih Download PDF, lalu Simpan sebagai PDF di dialog cetak browser. Tinggal kirim ke klien.</p></div>
  </div>
  <div class="cta"><a class="btn" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli Quot-in <span data-price>Rp89.000</span></a></div>
 </div></section>
 
-<section class="sec" id="demo"><div class="c">
- <div class="tc" aria-hidden="true"><span>03 / 11</span><i></i><span>DEMO</span></div>
- <span class="lbl">COBA SENDIRI</span>
- <h2>Diketik langsung muncul preview, REAL TIME BRO!</h2>
- <div class="studio"><div class="sbar"><span>PREVIEW</span><span><i class="dot"></i>LIVE</span></div><div class="sbody">
- <div class="tabs" role="tablist" aria-label="Demo Quot-in">
-  <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Preview langsung</button>
-  <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Terbuka atau tertutup</button>
-  <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Panduan nego</button>
- </div>
- <div class="tp panel" role="tabpanel" id="p1" aria-labelledby="t1">
-  <h3>Ketik di kiri, dokumen berubah di kanan.</h3>
-  <p>Coba ketik nama klien atau ubah harga. Dokumen ikut berubah saat itu juga.</p>
-  <div class="dgrid">
-   <form class="a-form" onsubmit="return false" autocomplete="off">
-    <label for="iC">Nama klien</label><input id="iC" maxlength="30" placeholder="Nama klien" value="PT Contoh Studio">
-    <label for="iN">Nama item</label><input id="iN" maxlength="30" placeholder="Nama item" value="Director">
-    <label for="iP">Harga (per hari, angka saja)</label><input id="iP" inputmode="numeric" maxlength="8" placeholder="Harga" value="2500000">
-   </form>
-   <div class="dwrap" style="border-radius:16px"><article class="doc th-mint" data-doc="demoA" data-tax="1" id="docA"><header class="dh"><div><div class="co">Studio Contoh</div><div class="cos">Jl. Contoh No. 0, Kota Contoh<br>(alamat contoh)</div></div><div class="dt"><div class="dtitle">Quotation</div><div class="meta">Contoh · CONTOH-002</div></div></header><div class="to"><span class="lbl">Kepada</span><b class="client">PT Contoh Studio</b></div><table class="items"><thead><tr><th class="c-n">Deskripsi</th><th class="c-q r">Qty</th><th class="c-p r">Harga</th><th class="c-a r">Jumlah</th></tr></thead><tbody id="aRows"><tr class="ir" data-q="2" data-p="2500000"><td class="nm">Director</td><td class="q r">2 hari</td><td class="p r">Rp2.500.000</td><td class="a r">Rp5.000.000</td></tr><tr class="ir" data-q="2" data-p="2000000"><td class="nm">DOP</td><td class="q r">2 hari</td><td class="p r">Rp2.000.000</td><td class="a r">Rp4.000.000</td></tr><tr class="ir" data-q="5" data-p="800000"><td class="nm">Editor</td><td class="q r">5 hari</td><td class="p r">Rp800.000</td><td class="a r">Rp4.000.000</td></tr></tbody></table><div class="totwrap"><div class="sum" id="aSum"><div class="srow" data-k="sub"><span>Subtotal</span><span class="v">Rp13.000.000</span></div><div class="srow" data-k="ppn"><span>PPN 11%</span><span class="v">Rp1.430.000</span></div><div class="srow tot" data-k="total"><span>Total</span><span class="v">Rp14.430.000</span></div></div></div></article></div>
-  </div>
-  <p class="cap">Demo ini jalan di browsermu saja dan tidak mengirim apa pun ke mana-mana. Di aplikasi, tampilan berdampingan tersedia di layar desktop 1200 px ke atas. Di HP dan tablet tidak ada tampilan berdampingan.</p>
- </div>
- <div class="tp panel" role="tabpanel" id="p2" aria-labelledby="t2">
-  <h3>Kamu yang menentukan apa yang klien lihat, per bagian.</h3>
-  <p>Tombol "Tampilkan rincian" dan "Tutup rincian" ada di setiap bagian. Saat ditutup, satu bagian jadi satu baris dengan subtotalnya. Nama item tetap tercetak sebagai daftar kecil, kolom harganya "—". Hitungan, pajak, dan ruang nego tidak berubah. Kamu juga bisa mencampur: bagian A terbuka, bagian B tertutup.</p>
-  <div class="dgrid">
-   <div class="ctl" id="bCtl"></div>
-   <div><div class="dwrap" style="border-radius:16px"><article id="docB" class="doc th-cream" data-doc="demoB" data-tax="1"><header class="dh"><div><div class="co">Studio Contoh</div><div class="cos">Jl. Contoh No. 0, Kota Contoh<br>(alamat contoh)</div></div><div class="dt"><div class="dtitle">Quotation</div><div class="meta">Contoh · CONTOH-001 · 23 Nov 2026</div></div></header><div class="to"><span class="lbl">Kepada</span><b class="client">PT Contoh Studio</b></div><table class="items"><thead><tr><th class="c-n">Deskripsi</th><th class="c-q r">Qty</th><th class="c-p r">Harga</th><th class="c-a r">Jumlah</th></tr></thead><tbody data-sec="Pra-produksi" data-open="1"><tr class="g"><td colspan="4">Pra-produksi</td></tr><tr class="ir" data-q="1" data-p="2500000"><td class="nm">Director</td><td class="q r">1 hari</td><td class="p r">Rp2.500.000</td><td class="a r">Rp2.500.000</td></tr><tr class="ir" data-q="2" data-p="1500000"><td class="nm">Producer</td><td class="q r">2 hari</td><td class="p r">Rp1.500.000</td><td class="a r">Rp3.000.000</td></tr><tr class="ir" data-q="1" data-p="2000000"><td class="nm">Penulisan skrip</td><td class="q r">1 paket</td><td class="p r">Rp2.000.000</td><td class="a r">Rp2.000.000</td></tr><tr class="sub"><td colspan="3">Subtotal Pra-produksi</td><td class="a r">Rp7.500.000</td></tr></tbody><tbody data-sec="Produksi" data-open="1"><tr class="g"><td colspan="4">Produksi</td></tr><tr class="ir" data-q="2" data-p="2500000"><td class="nm">Director</td><td class="q r">2 hari</td><td class="p r">Rp2.500.000</td><td class="a r">Rp5.000.000</td></tr><tr class="ir" data-q="2" data-p="2000000"><td class="nm">DOP</td><td class="q r">2 hari</td><td class="p r">Rp2.000.000</td><td class="a r">Rp4.000.000</td></tr><tr class="ir" data-q="2" data-p="750000"><td class="nm">Camera Assistant</td><td class="q r">2 hari</td><td class="p r">Rp750.000</td><td class="a r">Rp1.500.000</td></tr><tr class="ir" data-q="2" data-p="900000"><td class="nm">Gaffer</td><td class="q r">2 hari</td><td class="p r">Rp900.000</td><td class="a r">Rp1.800.000</td></tr><tr class="sub"><td colspan="3">Subtotal Produksi</td><td class="a r">Rp12.300.000</td></tr></tbody><tbody data-sec="Post" data-open="1"><tr class="g"><td colspan="4">Post</td></tr><tr class="ir" data-q="5" data-p="800000"><td class="nm">Editor</td><td class="q r">5 hari</td><td class="p r">Rp800.000</td><td class="a r">Rp4.000.000</td></tr><tr class="ir" data-q="1" data-p="1500000"><td class="nm">Colorist</td><td class="q r">1 paket</td><td class="p r">Rp1.500.000</td><td class="a r">Rp1.500.000</td></tr><tr class="sub"><td colspan="3">Subtotal Post</td><td class="a r">Rp5.500.000</td></tr></tbody></table><div class="totwrap"><div class="pay"><span class="ttl">Pembayaran</span>Bank Contoh<br>0000 0000 00<br>a.n. Studio Contoh<br><i>(rekening contoh)</i></div><div class="sum"><div class="srow" data-k="sub"><span>Subtotal</span><span class="v">Rp25.300.000</span></div><div class="srow" data-k="ppn"><span>PPN 11%</span><span class="v">Rp2.783.000</span></div><div class="srow tot" data-k="total"><span>Total</span><span class="v">Rp28.083.000</span></div></div></div><div class="tnc"><span class="ttl">Syarat dan ketentuan</span><ol><li><b>Pembayaran</b> sesuai termin yang disepakati.</li><li>Penawaran berlaku 14 hari sejak tanggal terbit.</li><li>Perubahan lingkup dikonfirmasi tertulis.</li></ol></div><div class="sign"><span>Hormat kami</span><span class="ln">Director (contoh)</span></div></article></div><p class="cap" id="bCap">Terbuka: klien melihat harga tiap item.</p></div>
-  </div>
-  <p class="cap">Per item juga ada pilihan "Borongan (1 harga)" atau "Jumlahkan rincian". Klien sering menawar harga satuan. Dengan rincian tertutup, obrolannya kembali ke nilai paketnya. Angka di demo adalah contoh.</p>
- </div>
- <div class="tp panel" role="tabpanel" id="p3" aria-labelledby="t3">
-  <h3>Tahu batas aman sebelum kamu menjawab tawaran.</h3>
-  <p>Quot-in punya panduan nego dan mode Harga deal (otomatis atau manual). Fee, kontingensi, dan markup dileburkan ke harga baris, jadi klien tidak melihat persentasenya.</p>
-  <div class="neg">
-   <div class="m"><span>Batas aman (contoh)</span><b>Rp22.770.000</b></div>
-   <div class="m"><span>Harga deal (contoh)</span><b>Rp24.000.000</b></div>
-   <div class="m"><span>Harga di dokumen (contoh)</span><b>Rp25.300.000</b></div>
-  </div>
-  <p class="cap">Angka di demo adalah contoh.</p>
- </div>
-</div></div></div></section>
-
 <section class="sec" id="tema" style="background:var(--s1)"><div class="c">
- <div class="tc" aria-hidden="true"><span>04 / 11</span><i></i><span>TEMA</span></div>
- <span class="lbl">9 DESAIN, LANGSUNG JADI</span>
- <h2>Langsung dapat 9 desain. Dokumenmu tidak lagi membosankan.</h2>
- <p class="lead">Template yang beredar di internet itu-itu saja, dan klienmu sudah sering melihatnya. Di Quot-in kamu langsung dapat 9 desain siap pakai, dari yang tenang untuk klien korporat sampai yang tegas untuk brand kreatif. Ganti dengan sekali klik, isinya tetap.</p>
- <p class="lead lead2">Desainnya terus bertambah lewat update, tanpa bayar lagi, selama Quot-in masih saya kembangkan.</p>
+ <div class="tc" aria-hidden="true"><span>04 / 10</span><i></i><span>TEMA</span></div>
+ <span class="lbl">9 TEMA</span>
+ <h2>9 tema, ganti dengan sekali klik.</h2>
+ <p class="lead">Dari yang tenang untuk klien korporat sampai yang tegas untuk brand. Isinya tetap, tampilannya yang ganti.</p>
+ <p class="lead lead2">Tema baru ikut masuk lewat update, tanpa bayar lagi, selama Quot-in masih saya kembangkan.</p>
  <div class="studio"><div class="sbar"><span>PREVIEW / TEMA</span><span><i class="dot"></i>LIVE</span></div><div class="sbody">
  <div class="chipbar" id="chipbar" role="group" aria-label="Pilih tema dokumen">
   <button class="tchip" data-t="pastel" aria-pressed="true">Pastel</button><button class="tchip" data-t="cream" aria-pressed="false">Bold Cream</button><button class="tchip" data-t="darkpink" aria-pressed="false">Dark Pink</button><button class="tchip" data-t="darkpurple" aria-pressed="false">Dark Purple</button><button class="tchip" data-t="violet" aria-pressed="false">Violet Noir</button><button class="tchip" data-t="mocha" aria-pressed="false">Mocha Editorial</button><button class="tchip" data-t="retro" aria-pressed="false">Retro Pastel</button><button class="tchip" data-t="mint" aria-pressed="false">Fresh Mint</button><button class="tchip" data-t="neon" aria-pressed="false">Neon Lime</button>
@@ -500,30 +501,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  <p class="cap" aria-live="polite">Klik nama tema untuk melihat contohnya. Warna dokumen hanya ada di dalam dokumen. Tema aktif: <b id="tName">Pastel</b>. <span id="tMood">Lembut dan rapi, aman untuk hampir semua klien.</span></p>
 </div></section>
 
-<section class="sec" id="fitur"><div class="c">
- <div class="tc" aria-hidden="true"><span>05 / 11</span><i></i><span>FITUR</span></div>
- <span class="lbl">PILIH SESUAI PEKERJAANMU</span>
- <h2>Dibuat dari kebutuhan pekerja kreatif, tetap pas untuk usaha jasa lain.</h2>
- <div class="mode" role="group" aria-label="Pilih jenis pekerjaan"><button id="mK" aria-pressed="true">Untuk pekerja kreatif</button><button id="mU" aria-pressed="false">Untuk semua usaha</button></div>
- <div class="fl" id="lK"><h3>Untuk pekerja kreatif</h3><ul class="feat">
-  <li class="panel"><b>01</b><span>Preset Video/Foto: Pra-produksi, Produksi, dan Post, berisi peran seperti Director dan Editor, bukan nama orang.</span></li>
-  <li class="panel"><b>02</b><span>Rincian bisa dibuka atau ditutup.</span></li>
-  <li class="panel"><b>03</b><span>Panduan nego dan Harga deal.</span></li>
-  <li class="panel"><b>04</b><span>Fee dan kontingensi tidak terlihat klien.</span></li>
-  <li class="panel"><b>05</b><span>Invoice per termin: 2 termin 50/50, 3 termin 50/30/20, atau termin bebas.</span></li>
-  <li class="panel"><b>06</b><span>Mata uang IDR, USD, SGD, EUR, GBP, AUD, JPY, MYR, THB, dan dokumen berbahasa Indonesia atau English.</span></li></ul></div>
- <div class="fl" id="lU"><h3>Untuk semua usaha</h3><ul class="feat">
-  <li class="panel"><b>01</b><span>Preset Dagang, Jasa, Event, dan Kosong.</span></li>
-  <li class="panel"><b>02</b><span>PPN 11% dan PPh 23 2%.</span></li>
-  <li class="panel"><b>03</b><span>Identitas dan tanda tangan tersimpan.</span></li>
-  <li class="panel"><b>04</b><span>Syarat dan ketentuan tertata.</span></li>
-  <li class="panel"><b>05</b><span>Riwayat dokumen tersimpan.</span></li>
-  <li class="panel"><b>06</b><span>Beranda ringkasan dan daftar klien dengan autocomplete.</span></li></ul></div>
- <p class="note">Pajak dihitung otomatis sebagai bantuan. Bukan nasihat pajak.</p>
-</div></section>
-
 <section class="sec" id="lengkap" style="background:var(--s1)"><div class="c">
- <div class="tc" aria-hidden="true"><span>06 / 11</span><i></i><span>FITUR LENGKAP</span></div>
+ <div class="tc" aria-hidden="true"><span>05 / 10</span><i></i><span>FITUR</span></div>
  <span class="lbl">SEMUA YANG KAMU BUTUHKAN</span>
  <h2>Hitungan, pajak, dan dokumen dalam satu aplikasi.</h2>
  <ul class="fgrid">
@@ -543,10 +522,10 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </div></section>
 
 <section class="sec" id="contoh"><div class="c">
- <div class="tc" aria-hidden="true"><span>07 / 11</span><i></i><span>CONTOH</span></div>
+ <div class="tc" aria-hidden="true"><span>06 / 10</span><i></i><span>CONTOH</span></div>
  <span class="lbl">CONTOH HASIL</span>
  <h2>Seperti ini dokumen yang keluar.</h2>
- <p class="lead">Geser untuk melihat tiga contoh. Ketuk untuk memperbesar.</p>
+ <p class="lead">Tiga contoh dengan nama samaran. Geser untuk melihat, ketuk untuk memperbesar.</p>
  <div class="gal" id="gal" tabindex="0" aria-label="Tiga contoh dokumen, geser ke samping">
   <div class="gi"><h3>Quotation video</h3><p>Paket video untuk "PT Contoh Studio". Bagian Pra-produksi, Produksi, dan Post berisi peran generik.</p><div class="zw"><div class="dwrap"><article class="doc th-violet" data-doc="gal1" data-tax="1"><header class="dh"><div><div class="co">Studio Contoh</div><div class="cos">Jl. Contoh No. 0, Kota Contoh<br>(alamat contoh)</div></div><div class="dt"><div class="dtitle">Quotation</div><div class="meta">Contoh · CONTOH-001 · 23 Nov 2026</div></div></header><div class="to"><span class="lbl">Kepada</span><b class="client">PT Contoh Studio</b></div><table class="items"><thead><tr><th class="c-n">Deskripsi</th><th class="c-q r">Qty</th><th class="c-p r">Harga</th><th class="c-a r">Jumlah</th></tr></thead><tbody data-sec="Pra-produksi" data-open="1"><tr class="g"><td colspan="4">Pra-produksi</td></tr><tr class="ir" data-q="1" data-p="2500000"><td class="nm">Director</td><td class="q r">1 hari</td><td class="p r">Rp2.500.000</td><td class="a r">Rp2.500.000</td></tr><tr class="ir" data-q="2" data-p="1500000"><td class="nm">Producer</td><td class="q r">2 hari</td><td class="p r">Rp1.500.000</td><td class="a r">Rp3.000.000</td></tr><tr class="ir" data-q="1" data-p="2000000"><td class="nm">Penulisan skrip</td><td class="q r">1 paket</td><td class="p r">Rp2.000.000</td><td class="a r">Rp2.000.000</td></tr><tr class="sub"><td colspan="3">Subtotal Pra-produksi</td><td class="a r">Rp7.500.000</td></tr></tbody><tbody data-sec="Produksi" data-open="1"><tr class="g"><td colspan="4">Produksi</td></tr><tr class="ir" data-q="2" data-p="2500000"><td class="nm">Director</td><td class="q r">2 hari</td><td class="p r">Rp2.500.000</td><td class="a r">Rp5.000.000</td></tr><tr class="ir" data-q="2" data-p="2000000"><td class="nm">DOP</td><td class="q r">2 hari</td><td class="p r">Rp2.000.000</td><td class="a r">Rp4.000.000</td></tr><tr class="ir" data-q="2" data-p="750000"><td class="nm">Camera Assistant</td><td class="q r">2 hari</td><td class="p r">Rp750.000</td><td class="a r">Rp1.500.000</td></tr><tr class="ir" data-q="2" data-p="900000"><td class="nm">Gaffer</td><td class="q r">2 hari</td><td class="p r">Rp900.000</td><td class="a r">Rp1.800.000</td></tr><tr class="sub"><td colspan="3">Subtotal Produksi</td><td class="a r">Rp12.300.000</td></tr></tbody><tbody data-sec="Post" data-open="1"><tr class="g"><td colspan="4">Post</td></tr><tr class="ir" data-q="5" data-p="800000"><td class="nm">Editor</td><td class="q r">5 hari</td><td class="p r">Rp800.000</td><td class="a r">Rp4.000.000</td></tr><tr class="ir" data-q="1" data-p="1500000"><td class="nm">Colorist</td><td class="q r">1 paket</td><td class="p r">Rp1.500.000</td><td class="a r">Rp1.500.000</td></tr><tr class="sub"><td colspan="3">Subtotal Post</td><td class="a r">Rp5.500.000</td></tr></tbody></table><div class="totwrap"><div class="pay"><span class="ttl">Pembayaran</span>Bank Contoh<br>0000 0000 00<br>a.n. Studio Contoh<br><i>(rekening contoh)</i></div><div class="sum"><div class="srow" data-k="sub"><span>Subtotal</span><span class="v">Rp25.300.000</span></div><div class="srow" data-k="ppn"><span>PPN 11%</span><span class="v">Rp2.783.000</span></div><div class="srow tot" data-k="total"><span>Total</span><span class="v">Rp28.083.000</span></div></div></div><div class="tnc"><span class="ttl">Syarat dan ketentuan</span><ol><li><b>Pembayaran</b> sesuai termin yang disepakati.</li><li>Penawaran berlaku 14 hari sejak tanggal terbit.</li><li>Perubahan lingkup dikonfirmasi tertulis.</li></ol></div><div class="sign"><span>Hormat kami</span><span class="ln">Director (contoh)</span></div></article></div><button class="zb" type="button" aria-label="Perbesar contoh: Quotation video"></button><span class="zhint" aria-hidden="true">Ketuk untuk perbesar</span></div></div>
   <div class="gi"><h3>Quotation foto/event</h3><p>Paket foto dokumentasi untuk "Brand Kopi Lokal". Satu bagian dalam keadaan tertutup.</p><div class="zw"><div class="dwrap"><article class="doc th-retro" data-doc="gal2" data-tax="0"><header class="dh"><div><div class="co">Studio Contoh</div><div class="cos">Jl. Contoh No. 0, Kota Contoh<br>(alamat contoh)</div></div><div class="dt"><div class="dtitle">Quotation</div><div class="meta">Contoh · CONTOH-001 · 23 Nov 2026</div></div></header><div class="to"><span class="lbl">Kepada</span><b class="client">Brand Kopi Lokal</b></div><table class="items"><thead><tr><th class="c-n">Deskripsi</th><th class="c-q r">Qty</th><th class="c-p r">Harga</th><th class="c-a r">Jumlah</th></tr></thead><tbody data-sec="Pemotretan" data-open="1"><tr class="g"><td colspan="4">Pemotretan</td></tr><tr class="ir" data-q="1" data-p="2500000"><td class="nm">Fotografer</td><td class="q r">1 hari</td><td class="p r">Rp2.500.000</td><td class="a r">Rp2.500.000</td></tr><tr class="ir" data-q="1" data-p="800000"><td class="nm">Asisten Fotografer</td><td class="q r">1 hari</td><td class="p r">Rp800.000</td><td class="a r">Rp800.000</td></tr><tr class="ir" data-q="2" data-p="400000"><td class="nm">Liputan tambahan</td><td class="q r">2 jam</td><td class="p r">Rp400.000</td><td class="a r">Rp800.000</td></tr><tr class="sub"><td colspan="3">Subtotal Pemotretan</td><td class="a r">Rp4.100.000</td></tr></tbody><tbody data-sec="Pasca-produksi" data-open="0"><tr class="closed" data-amts="600000,1500000,300000"><td class="nm"><b>Pasca-produksi</b><span class="iname">Seleksi foto · Retouch foto terpilih · Pengiriman file digital</span></td><td class="q r">1 paket</td><td class="p r">—</td><td class="a r">Rp2.400.000</td></tr></tbody></table><div class="totwrap"><div class="pay"><span class="ttl">Pembayaran</span>Bank Contoh<br>0000 0000 00<br>a.n. Studio Contoh<br><i>(rekening contoh)</i></div><div class="sum"><div class="srow" data-k="sub"><span>Subtotal</span><span class="v">Rp6.500.000</span></div><div class="srow tot" data-k="total"><span>Total</span><span class="v">Rp6.500.000</span></div></div></div><div class="tnc"><span class="ttl">Syarat dan ketentuan</span><ol><li><b>Pembayaran</b> sesuai termin yang disepakati.</li><li>Penawaran berlaku 14 hari sejak tanggal terbit.</li><li>Perubahan lingkup dikonfirmasi tertulis.</li></ol></div><div class="sign"><span>Hormat kami</span><span class="ln">Director (contoh)</span></div></article></div><button class="zb" type="button" aria-label="Perbesar contoh: Quotation foto dan event"></button><span class="zhint" aria-hidden="true">Ketuk untuk perbesar</span></div></div>
@@ -556,13 +535,13 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </div></section>
 
 <section class="sec" id="video" style="background:var(--s1)"><div class="c">
-  <div class="tc" aria-hidden="true"><span>08 / 11</span><i></i><span>VIDEO</span></div>
-  <span class="lbl">PANDUAN VIDEO</span>
-  <h2>Tonton cara pakainya, langsung dari aplikasinya.</h2>
-  <p class="lead">Tiga video singkat dengan subtitle. Pilih yang sesuai dengan pekerjaanmu.</p>
+  <div class="tc" aria-hidden="true"><span>07 / 10</span><i></i><span>VIDEO</span></div>
+  <span class="lbl">VIDEO PANDUAN</span>
+  <h2>Lihat cara pakainya.</h2>
+  <p class="lead">Tiga video singkat dengan subtitle, direkam langsung dari aplikasinya.</p>
   <div class="vtabs" role="tablist" aria-label="Pilih video panduan">
-   <button type="button" role="tab" id="vt1" aria-selected="true" data-v="1" data-src="/quotin-v1.mp4" data-poster="/quotin-v1.jpg"><b>Quotation untuk pekerja kreatif</b><span>1:10</span></button>
-   <button type="button" role="tab" id="vt2" aria-selected="false" data-v="2" data-src="/quotin-v2.mp4" data-poster="/quotin-v2.jpg"><b>Quotation untuk usaha non-kreatif</b><span>0:49</span></button>
+   <button type="button" role="tab" id="vt1" aria-selected="true" data-v="1" data-src="/quotin-v1.mp4" data-poster="/quotin-v1.jpg"><b>Quotation lengkap (contoh jasa produksi)</b><span>1:10</span></button>
+   <button type="button" role="tab" id="vt2" aria-selected="false" data-v="2" data-src="/quotin-v2.mp4" data-poster="/quotin-v2.jpg"><b>Quotation untuk dagang dan jasa lain</b><span>0:49</span></button>
    <button type="button" role="tab" id="vt3" aria-selected="false" data-v="3" data-src="/quotin-v3.mp4" data-poster="/quotin-v3.jpg"><b>Invoice per termin</b><span>0:48</span></button>
   </div>
   <div class="vf vplayer">
@@ -572,28 +551,25 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  </div></section>
 
 <section class="sec" id="percaya"><div class="c">
- <div class="tc" aria-hidden="true"><span>09 / 11</span><i></i><span>KEPERCAYAAN</span></div>
+ <div class="tc" aria-hidden="true"><span>08 / 10</span><i></i><span>KEPERCAYAAN</span></div>
  <span class="lbl">YANG BISA KAMU PEGANG</span>
- <h2>Lima hal yang jujur kami sampaikan.</h2>
+ <h2>Hal-hal yang jujur kami sampaikan.</h2>
  <ol class="trust">
-  <li class="panel"><b>01</b><span>Datamu tersimpan di browser perangkatmu. Tidak ada server dan tidak ada akun.</span></li>
+  <li class="panel"><b>01</b><span>Datamu ada di browser perangkatmu. Tanpa akun dan tanpa server.</span></li>
   <li class="panel"><b>02</b><span>Setelah dibuka pertama kali, bisa dipakai tanpa internet. Saat offline, font tampil memakai font sistem.</span></li>
-  <li class="panel"><b>03</b><span>Ada tombol Backup data untuk mengunduh datamu jadi satu file. Restore menambah data, tidak menimpa. Ada cadangan otomatis dan pengingat setelah lebih dari 14 hari tanpa backup.</span></li>
-  <li class="panel"><b>04</b><span>Hitungan dilakukan otomatis. Tetap cek angka sebelum kamu kirim ke klien.</span></li>
-  <li class="panel"><b>05</b><span>Update gratis selama Quot-in masih saya kembangkan. Kalau pengembangan berhenti, versi terakhir tetap bisa kamu pakai.</span></li>
+  <li class="panel"><b>03</b><span>Ada tombol Backup data, restore yang menambah tanpa menimpa, cadangan otomatis, dan pengingat kalau sudah lebih dari 14 hari belum backup.</span></li>
+  <li class="panel"><b>04</b><span>Hitungannya otomatis. Tetap cek angkanya sebelum dikirim ke klien.</span></li>
  </ol>
- <!-- TODO pemilik: pastikan salinan file/hosting tetap tersedia -->
  <p class="note">Tanya-tanya: DM Instagram <a class="link" href="https://instagram.com/michiotakayuki" target="_blank" rel="noopener noreferrer">@michiotakayuki</a> (follow dulu)</p>
  <div class="know"><h3>Perlu kamu tahu</h3><ul>
-  <li>Data ada di browser. Kalau data situs dihapus, data Quot-in ikut hilang.</li>
+  <li>Kalau data situs di browser dihapus, data Quot-in ikut hilang. Simpan backup berkala.</li>
   <li>Data tidak sinkron antar perangkat, dan satu lisensi untuk satu perangkat. <a class="link" href="/quotin-perangkat.html">Penjelasan lengkap</a>.</li>
-  <li>Simpan backup secara berkala.</li>
-  <li>Tampilan berdampingan hanya di layar desktop 1200 px ke atas.</li>
+  <li>Tampilan berdampingan (form kiri, dokumen kanan) hanya di layar desktop 1200 px ke atas.</li>
   <li>PDF dibuat lewat dialog cetak browser (Simpan sebagai PDF).</li></ul></div>
 </div></section>
 
 <section class="sec" id="harga" style="background:var(--s1)"><div class="c">
- <div class="tc" aria-hidden="true"><span>10 / 11</span><i></i><span>HARGA</span></div>
+ <div class="tc" aria-hidden="true"><span>09 / 10</span><i></i><span>HARGA</span></div>
  <span class="lbl">HARGA</span>
  <h2>Bayar sekali, pakai terus.</h2>
  <div class="pc panel">
@@ -603,41 +579,41 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="once">Beli sekali.</div>
   <div class="launch">Harga normal nanti <span data-normal>Rp199.000</span>, naik bertahap.</div>
   <ul>
-   <li>Link aplikasi dan kode lisensi dikirim setelah pembayaran lewat email yang kamu isi di checkout</li>
+   <li>Link aplikasi dan kode lisensi dikirim ke email yang kamu isi di checkout</li>
    <li>Satu lisensi untuk satu perangkat</li>
-   <li>9 tema, quotation dan invoice per termin</li>
-   <li>Update gratis selama Quot-in masih saya kembangkan. Kalau pengembangan berhenti, versi terakhir tetap bisa kamu pakai.</li>
+   <li>Quotation, invoice per termin, dan 9 tema</li>
+   <li>Update gratis selama Quot-in masih saya kembangkan</li>
   </ul>
   <!-- TODO pemilik: konfirmasi kanal pengiriman; pastikan salinan file/hosting tetap tersedia -->
   <a class="btn" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli Quot-in <span data-price>Rp89.000</span></a>
  </div>
  <p class="note pnote">Checkout lewat lynk.id. Setelah dibuka pertama kali, aplikasi bisa dipakai tanpa internet. Data tersimpan di perangkatmu, jadi simpan backup berkala.</p>
  <div class="cust panel">
-  <p>Ingin custom quotation/invoice untuk perusahaan kamu? Kontak di sini.</p>
+  <p>Butuh quotation atau invoice custom untuk perusahaanmu? Kontak di sini.</p>
   <a class="ig" href="https://instagram.com/michiotakayuki" target="_blank" rel="noopener noreferrer" aria-label="Kontak lewat Instagram @michiotakayuki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>@michiotakayuki</a>
  </div>
 </div></section>
 
 <section class="sec" id="faq"><div class="c">
- <div class="tc" aria-hidden="true"><span>11 / 11</span><i></i><span>FAQ</span></div>
+ <div class="tc" aria-hidden="true"><span>10 / 10</span><i></i><span>FAQ</span></div>
  <span class="lbl">PERTANYAAN UMUM</span>
  <h2>Yang sering ditanyakan.</h2>
  <div class="faq">
-  <details><summary>Perlu internet?</summary><p>Dibuka pertama kali butuh internet. Setelah itu bisa dipakai tanpa internet. Saat offline, font tampil memakai font sistem. Kalau dibuka dari link aplikasi, Quot-in juga bisa dipasang seperti aplikasi (PWA).</p></details>
-  <details><summary>Datanya disimpan di mana? Kalau hilang bagaimana?</summary><p>Di browser perangkatmu (localStorage), tanpa server dan tanpa akun. Kalau kamu menghapus data situs, data ikut hilang. Karena itu ada tombol Backup data untuk mengunduh datamu, restore yang menambah tanpa menimpa, cadangan otomatis, dan pengingat setelah lebih dari 14 hari.</p></details>
-  <details><summary>Bisa dipakai di HP?</summary><p>Tampilan berdampingan (form kiri, dokumen kanan) hanya muncul di layar desktop 1200 px ke atas. Di HP dan tablet tidak ada tampilan berdampingan. Untuk pengalaman terbaik, pakai laptop.</p></details>
-  <details><summary>Bagaimana dengan PDF?</summary><p>Tombol Download PDF membuka dialog cetak browser. Dari sana kamu pilih Simpan sebagai PDF. Perlu beberapa klik, tapi gampang dan hasilnya sesuai tampilan dokumen.</p></details>
-  <details><summary>Apakah pajaknya otomatis benar?</summary><p>Tersedia PPN 11% (tidak, dibebankan, atau termasuk) dan PPh 23 2%. Hitungannya otomatis, tapi tetap cek angka sebelum kirim. Quot-in tidak memberi nasihat pajak, jadi untuk urusan pajak tanyakan ke konsultan atau akuntanmu.</p></details>
-  <details><summary>Bisa dipakai di lebih dari satu laptop atau perangkat?</summary><p>Belum. Satu lisensi untuk satu perangkat, dan data tidak sinkron antar perangkat. Pemakaian 2 sampai 5 perangkat direncanakan di update berikutnya, belum ada tanggalnya. Punya kebutuhan khusus? DM Instagram @michiotakayuki (follow dulu). <a class="link" href="/quotin-perangkat.html">Penjelasan lengkap</a>.</p></details>
-  <details><summary>Apa yang belum ada?</summary><p>Quot-in belum punya rate card tersimpan, kolom khusus hak cipta, usage, atau revisi (kamu bisa mengetiknya di syarat dan ketentuan), tanda tangan elektronik, kirim dokumen lewat email atau pesan dari aplikasi, status quotation, pengingat jatuh tempo, dan sinkron cloud. Daftar klien hanya untuk nama dan autocomplete, bukan database kontak.</p></details>
-  <details><summary>Setelah bayar, saya dapat apa? Update bagaimana?</summary><p>Link aplikasi dan kode lisensi dikirim setelah pembayaran lewat email yang kamu isi di checkout. Update gratis selama Quot-in masih saya kembangkan. Kalau pengembangan berhenti, versi terakhir tetap bisa kamu pakai.</p></details>
-  <details><summary>Kalau ada pertanyaan, hubungi ke mana?</summary><p>Tanya lewat DM Instagram <a class="link" href="https://instagram.com/michiotakayuki" target="_blank" rel="noopener noreferrer">@michiotakayuki</a>. Follow dulu supaya pesanmu langsung masuk dan tidak tertahan di message requests.</p></details>
+  <details><summary>Perlu internet?</summary><p>Dibuka pertama kali butuh internet. Setelah itu bisa dipakai tanpa internet, hanya font yang berganti ke font sistem. Dari link aplikasi, Quot-in juga bisa dipasang seperti aplikasi (PWA).</p></details>
+  <details><summary>Datanya disimpan di mana? Kalau hilang gimana?</summary><p>Di browser perangkatmu, tanpa server dan tanpa akun. Kalau data situs dihapus, data ikut hilang. Makanya ada tombol Backup data, cadangan otomatis, dan pengingat setelah 14 hari. Restore menambah data, tidak menimpa.</p></details>
+  <details><summary>Bisa dipakai di HP?</summary><p>Bisa dibuka di HP, tapi tampilan berdampingan (form kiri, dokumen kanan) hanya ada di layar desktop 1200 px ke atas. Untuk yang paling nyaman, pakai laptop.</p></details>
+  <details><summary>PDF-nya gimana?</summary><p>Tombol Download PDF membuka dialog cetak browser, lalu pilih Simpan sebagai PDF. Hasilnya sama dengan tampilan dokumen.</p></details>
+  <details><summary>Pajaknya otomatis benar?</summary><p>PPN 11% (tidak, dibebankan, atau termasuk) dan PPh 23 2% dihitung otomatis. Tetap cek angkanya sebelum kirim, dan untuk urusan pajak tanyakan ke akuntanmu. Quot-in bukan nasihat pajak.</p></details>
+  <details><summary>Bisa dipakai di lebih dari satu perangkat?</summary><p>Belum. Satu lisensi untuk satu perangkat, dan data tidak sinkron antar perangkat. Pemakaian 2 sampai 5 perangkat direncanakan di update berikutnya, belum ada tanggalnya. <a class="link" href="/quotin-perangkat.html">Penjelasan lengkap</a>.</p></details>
+  <details><summary>Apa yang belum ada?</summary><p>Rate card tersimpan, tanda tangan elektronik, kirim dokumen lewat email atau WhatsApp dari aplikasi, status quotation, pengingat jatuh tempo, dan sinkron cloud. Daftar klien hanya untuk nama dan autocomplete.</p></details>
+  <details><summary>Setelah bayar, dapat apa? Update gimana?</summary><p>Link aplikasi dan kode lisensi dikirim ke email yang kamu isi di checkout. Update gratis selama Quot-in masih saya kembangkan. Kalau pengembangan berhenti, versi terakhir tetap bisa kamu pakai.</p></details>
+  <details><summary>Tanya ke mana?</summary><p>DM Instagram <a class="link" href="https://instagram.com/michiotakayuki" target="_blank" rel="noopener noreferrer">@michiotakayuki</a>. Follow dulu supaya pesanmu langsung masuk dan tidak tertahan di message requests.</p></details>
  </div>
 </div></section>
 
 <section id="akhir"><div class="c">
- <h2>Siap bikin quotation berikutnya?</h2>
- <p class="b">Isi sekali, pilih tema, simpan sebagai PDF. Satu pembelian, data tetap di perangkatmu.</p>
+ <h2>Siap bikin quotation dan invoice berikutnya?</h2>
+ <p class="b">Isi sekali, pilih tema, simpan sebagai PDF. Sekali bayar, data tetap di perangkatmu.</p>
  <a class="btn" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli Quot-in <span data-price>Rp89.000</span></a>
  <p class="small">Harga peluncuran <span data-price>Rp89.000</span>, <s data-normal>Rp199.000</s>. Harga normal nanti <span data-normal>Rp199.000</span>, naik bertahap. Setelah dibuka pertama kali, bisa dipakai tanpa internet.</p>
 </div></section>
@@ -660,7 +636,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <footer><div class="c"><p><a class="link" href="/quotin-perangkat.html">Soal perangkat dan lisensi</a></p><p style="margin-top:8px">Quot-in oleh DailyResource. Perhitungan pajak dan angka adalah bantuan, mohon dicek sebelum dikirim.</p><p style="margin-top:8px">Tanya-tanya: DM Instagram <a class="link" href="https://instagram.com/michiotakayuki" target="_blank" rel="noopener noreferrer">@michiotakayuki</a> (follow dulu)</p></div></footer>
 
-<div class="stk" id="stk"><span>Quot-in, beli sekali<small class="sk">Harga peluncuran <s data-normal>Rp199.000</s></small></span><a class="btn sm" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli <span data-price>Rp89.000</span></a></div>
+<div class="stk" id="stk"><span>Quot-in, sekali bayar<small class="sk">Harga peluncuran <s data-normal>Rp199.000</s></small></span><a class="btn sm" data-checkout href="https://lynk.id/maretaputri/1r10r395dl57/checkout">Beli <span data-price>Rp89.000</span></a></div>
 
 <dialog id="dlg" aria-label="Contoh dokumen diperbesar"><button class="dclose" id="dClose" type="button" aria-label="Tutup"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="#F4F3EE" stroke-width="2" stroke-linecap="round"/></svg></button><div class="dbody" id="dBody"></div></dialog>
 
@@ -851,6 +827,49 @@ tabs.forEach(function(b,i){b.addEventListener("click",function(){pick(b)});b.add
       a.href=u.toString();
     }catch(e){}
   });
+})();
+</script>
+<script>
+(function(){
+"use strict";
+var d=document,$=function(i){return d.getElementById(i)};
+if(!$("mdDoc"))return;
+function idr(n){return "Rp"+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+function ppn(x){return Math.floor((x*11+50)/100)}
+function clean(v){return v.replace(/[\u0000-\u001f<>]/g,"")}
+function num(v){var t=v.replace(/\D/g,"");return t?parseInt(t,10):0}
+var inv=false,closed=false;
+var names=[].slice.call(d.querySelectorAll(".mdN")),qs=[].slice.call(d.querySelectorAll(".mdA")),ps=[].slice.call(d.querySelectorAll(".mdP"));
+function cell(tr,i,t){tr.children[i].textContent=t}
+function upd(){
+ qs.concat(ps).forEach(function(e){var c=e.value.replace(/\D/g,"");if(c!==e.value)e.value=c});
+ $("mdCo").textContent=clean($("mdB").value).trim()||"Nama usahamu";
+ $("mdCl").textContent=clean($("mdC").value).trim()||"Nama klien";
+ $("mdTitle").textContent=inv?"Invoice":"Quotation";
+ $("mdMeta").textContent="Contoh · "+(inv?"INV-001":"QT-001");
+ $("mdBank").hidden=!inv;
+ var rows=[],sub=0,i;
+ for(i=0;i<3;i++){var n=clean(names[i].value).trim()||"Item "+(i+1),q=num(qs[i].value),p=num(ps[i].value);rows.push({n:n,q:q,p:p});sub+=q*p}
+ var tb=$("mdRows");tb.innerHTML="";
+ if(closed){
+  var tr=d.createElement("tr");tr.className="closed";
+  tr.innerHTML='<td class="nm"><b></b><span class="iname"></span></td><td class="q r">1 paket</td><td class="p r">—</td><td class="a r"></td>';
+  tr.querySelector("b").textContent="Paket pekerjaan";
+  tr.querySelector(".iname").textContent=rows.map(function(r){return r.n}).join(" · ");
+  cell(tr,3,idr(sub));tb.appendChild(tr);
+ }else{
+  rows.forEach(function(r){var tr=d.createElement("tr");tr.className="ir";tr.innerHTML='<td class="nm"></td><td class="q r"></td><td class="p r"></td><td class="a r"></td>';cell(tr,0,r.n);cell(tr,1,r.q+" unit");cell(tr,2,idr(r.p));cell(tr,3,idr(r.q*r.p));tb.appendChild(tr)});
+ }
+ var pp=ppn(sub);
+ $("mdSum").innerHTML='<div class="srow" data-k="sub"><span>Subtotal</span><span class="v">'+idr(sub)+'</span></div><div class="srow" data-k="ppn"><span>PPN 11%</span><span class="v">'+idr(pp)+'</span></div><div class="srow tot" data-k="total"><span>Total</span><span class="v">'+idr(sub+pp)+'</span></div>';
+ $("mdCap").textContent=closed?"Rincian tertutup: klien melihat satu harga paket, nama item tetap terbaca.":"Rincian terbuka: klien melihat harga tiap item.";
+}
+[].slice.call(d.querySelectorAll(".md-form input")).forEach(function(e){e.addEventListener("input",upd)});
+$("mdT").addEventListener("click",function(){closed=!closed;this.setAttribute("aria-pressed",closed);this.textContent=closed?"Tampilkan rincian":"Tutup rincian";upd()});
+function mode(v){inv=v;$("mdQ").setAttribute("aria-pressed",!v);$("mdI").setAttribute("aria-pressed",v);upd()}
+$("mdQ").addEventListener("click",function(){mode(false)});
+$("mdI").addEventListener("click",function(){mode(true)});
+upd();
 })();
 </script>
 </body>
